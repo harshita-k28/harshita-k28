@@ -1,16 +1,26 @@
-## Hi there 👋
 
-<!--
-**harshita-k28/harshita-k28** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there, I'm Harshita Kandanala 👋
 
-Here are some ideas to get you started:
+### About Me
+I am a Computer Science undergraduate specializing in **Cybersecurity** at Manipal Institute of Technology, Bengalore.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### What I'm Currently Working On
+* **Prompt Engineering Firewall:** Designing and testing input guardrails to detect and block prompt injection and adversarial LLM exploits.
+* **Security Labs:** Testing Web Application Firewall (WAF) filtering rules against simulated attacks and building Splunk SIEM log analysis workflows.
+
+---
+
+### Tools & Tech Stack
+* **Languages:** Python, C, Java, SQL (MySQL), R, Bash
+* **Security & Monitoring:** Splunk Enterprise, Kali Linux, Ubuntu (WSL2), Vanta
+* **Data & ML:** `pandas`, `scikit-learn`, `umap`, `matplotlib`, `ggplot2`
+* **Frameworks & Tools:** Flask, React, Git, VS Code, Overleaf
+
+---
+
+### How to Reach Me
+* **LinkedIn:** [linkedin.com/in/your-handle](www.linkedin.com/in/harshita-kandanala-5a7297334)
+* **Email:** harshita.kandanala@gmail.com
+<!-- **Portfolio / Resume:** [your-portfolio-link.com](https://your-portfolio-link.com)>
