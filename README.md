@@ -21,6 +21,6 @@ I am a Computer Science undergraduate specializing in **Cybersecurity** at Manip
 ---
 
 ### How to Reach Me
-* **LinkedIn:** [linkedin.com/in/your-handle](www.linkedin.com/in/harshita-kandanala-5a7297334)
+* **LinkedIn:** [www.linkedin.com/in/harshita-kandanala-5a7297334](www.linkedin.com/in/harshita-kandanala-5a7297334)
 * **Email:** harshita.kandanala@gmail.com
 <!-- **Portfolio / Resume:** [your-portfolio-link.com](https://your-portfolio-link.com)>
