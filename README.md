@@ -1,5 +1,5 @@
 
-# Hi there, I'm Harshita Kandanala 👋
+# Hi there, I'm Harshita! 👋
 
 ### About Me
 I am a Computer Science undergraduate specializing in **Cybersecurity** at Manipal Institute of Technology, Bengalore.
